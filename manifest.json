@@ -1,0 +1,8 @@
+{
+  "name": "Expense Tracker",
+  "short_name": "Cheltuieli",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff"
+}

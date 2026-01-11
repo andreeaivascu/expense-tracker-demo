@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cheltuieli</title>
+
+  <link rel="manifest" href="manifest.json">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+
+  <style>
+    body { font-family: system-ui; margin: 20px; }
+    input, select, button { width: 100%; margin: 6px 0; }
+    ul { padding: 0; }
+    li { list-style: none; padding: 8px; border-bottom: 1px solid #ddd; }
+  </style>
+</head>
+<body>
+
+  <h2>💸 Cheltuieli</h2>
+
+  <input id="amount" type="number" placeholder="Sumă">
+  <input id="category" placeholder="Categorie">
+  <input id="note" placeholder="Descriere">
+  <button onclick="addExpense()">Adaugă</button>
+
+  <h3>Lista</h3>
+  <ul id="list"></ul>
+
+  <h3>Total: <span id="total">0</span> RON</h3>
+
+  <script src="app.js"></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('sw.js');
+    }
+  </script>
+</body>
+</html>
